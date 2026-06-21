@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Always Clean | Professional Cleaning Services</title>
+
+<style>
+:root{
+    --green:#2E8B57;
+    --dark-green:#1F5E3B;
+    --brown:#8B5A2B;
+    --light:#F8F6F2;
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:var(--light);
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:var(--dark-green);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+}
+
+.hero{
+    min-height:85vh;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:var(--brown);
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#6b4320;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    color:var(--dark-green);
+    margin-bottom:50px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    color:var(--brown);
+    margin-bottom:15px;
+}
+
+.about{
+    background:#eef5ee;
+    text-align:center;
+}
+
+.owner{
+    font-size:1.2rem;
+    margin-top:15px;
+    color:var(--brown);
+    font-weight:bold;
+}
+
+.contact{
+    background:var(--dark-green);
+    color:white;
+}
+
+.contact-container{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+}
+
+.contact-info{
+    font-size:1.2rem;
+    margin-top:30px;
+}
+
+.contact-info p{
+    margin:10px 0;
+}
+
+footer{
+    background:#143624;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:2.8rem;
+    }
+
+    nav{
+        display:none;
+    }
+
+    section{
+        padding:60px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Always Clean</div>
+
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Always Clean</h1>
+        <p>Professional Residential Cleaning Services</p>
+        <a href="#contact" class="btn">Book an Appointment</a>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>House Cleaning</h3>
+            <p>
+                Routine and one-time cleaning services to keep your
+                home spotless, fresh, and comfortable.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Deep Cleaning</h3>
+            <p>
+                Detailed cleaning for kitchens, bathrooms, floors,
+                baseboards, and hard-to-reach areas.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Always Clean</h2>
+
+    <p>
+        At Always Clean, we believe every home deserves a fresh,
+        healthy, and welcoming environment. We are committed to
+        providing dependable, high-quality cleaning services with
+        attention to detail and exceptional customer care.
+    </p>
+
+    <p class="owner">
+        Owned and Operated by Monica Cacheux
+    </p>
+</section>
+
+<section id="contact" class="contact">
+
+    <div class="contact-container">
+
+        <h2 class="section-title" style="color:white;">
+            Schedule an Appointment
+        </h2>
+
+        <p>
+            Ready for a cleaner home? Contact us today for a free estimate.
+        </p>
+
+        <div class="contact-info">
+            <p><strong>Owner:</strong> Monica Cacheux</p>
+            <p><strong>Phone:</strong> (856) 676-5671</p>
+            <p><strong>Email:</strong> cacheux@gmail.com</p>
+        </div>
+
+        <br><br>
+
+        <a href="tel:8566765671" class="btn">
+            Call Now
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Always Clean | Professional Cleaning Services</p>
+</footer>
+
+</body>
+</html>
